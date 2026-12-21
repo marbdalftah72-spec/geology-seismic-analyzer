@@ -1,0 +1,852 @@
+[
+  {
+    "depth_class": "intermediate",
+    "depth_km": 120.3,
+    "event_id": "SIM42-00014",
+    "event_type": "earthquake",
+    "latitude": 24.5296,
+    "longitude": 138.063,
+    "magnitude": 3.55,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-01-05T04:34:25.507989+00:00",
+    "region": "Vanuatu",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 47.4,
+    "event_id": "SIM42-00033",
+    "event_type": "earthquake",
+    "latitude": 26.1187,
+    "longitude": 141.3045,
+    "magnitude": 3.31,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-01-21T18:15:54.426324+00:00",
+    "region": "Central Chile",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 5.6,
+    "event_id": "SIM42-00023",
+    "event_type": "earthquake",
+    "latitude": 41.2685,
+    "longitude": 140.2834,
+    "magnitude": 3.01,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-01-25T14:25:36.747287+00:00",
+    "region": "South Sandwich",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 33.4,
+    "event_id": "SIM42-00025",
+    "event_type": "earthquake",
+    "latitude": 35.1991,
+    "longitude": 144.5229,
+    "magnitude": 3.47,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-02-04T10:17:38.318168+00:00",
+    "region": "South Sandwich",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 51.4,
+    "event_id": "SIM42-00043",
+    "event_type": "earthquake",
+    "latitude": 29.1572,
+    "longitude": 142.2357,
+    "magnitude": 4.26,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-02-10T20:00:54.698265+00:00",
+    "region": "Central Chile",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 11.6,
+    "event_id": "SIM42-00044",
+    "event_type": "earthquake",
+    "latitude": 37.6797,
+    "longitude": 135.4425,
+    "magnitude": 3.16,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-02-16T12:25:21.896082+00:00",
+    "region": "Aleutian Arc",
+    "reviewed": false,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 16.5,
+    "event_id": "SIM42-00024",
+    "event_type": "earthquake",
+    "latitude": 35.4479,
+    "longitude": 145.9311,
+    "magnitude": 4.19,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-02-18T07:03:06.461392+00:00",
+    "region": "Sumatra",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "deep",
+    "depth_km": 357.4,
+    "event_id": "SIM42-00012",
+    "event_type": "earthquake",
+    "latitude": 31.7182,
+    "longitude": 138.0998,
+    "magnitude": 3.3,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-02-20T11:47:09.906878+00:00",
+    "region": "Aleutian Arc",
+    "reviewed": false,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 29.7,
+    "event_id": "SIM42-00038",
+    "event_type": "earthquake",
+    "latitude": 41.0264,
+    "longitude": 134.4021,
+    "magnitude": 3.78,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-02-27T13:51:44.105218+00:00",
+    "region": "Mindanao",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 22.8,
+    "event_id": "SIM42-00015",
+    "event_type": "earthquake",
+    "latitude": 35.4253,
+    "longitude": 136.3773,
+    "magnitude": 3.0,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-02-27T17:27:42.941014+00:00",
+    "region": "Mindanao",
+    "reviewed": false,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 18.2,
+    "event_id": "SIM42-00046",
+    "event_type": "earthquake",
+    "latitude": 34.9701,
+    "longitude": 130.8778,
+    "magnitude": 3.7,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-03-01T07:30:55.727279+00:00",
+    "region": "Central Chile",
+    "reviewed": false,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 21.3,
+    "event_id": "SIM42-00000",
+    "event_type": "earthquake",
+    "latitude": 34.4236,
+    "longitude": 139.3084,
+    "magnitude": 3.58,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-03-23T11:19:33.838261+00:00",
+    "region": "Vanuatu",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 7.0,
+    "event_id": "SIM42-00006",
+    "event_type": "earthquake",
+    "latitude": 35.4577,
+    "longitude": 143.2745,
+    "magnitude": 3.05,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-03-26T23:14:53.392281+00:00",
+    "region": "Mindanao",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 49.9,
+    "event_id": "SIM42-00020",
+    "event_type": "earthquake",
+    "latitude": 38.143,
+    "longitude": 143.2799,
+    "magnitude": 3.89,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-04-07T17:53:45.850254+00:00",
+    "region": "Banda Sea",
+    "reviewed": false,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 37.8,
+    "event_id": "SIM42-00002",
+    "event_type": "earthquake",
+    "latitude": 33.7439,
+    "longitude": 136.0217,
+    "magnitude": 3.88,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-04-12T12:57:02.174762+00:00",
+    "region": "Central Chile",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "intermediate",
+    "depth_km": 127.4,
+    "event_id": "SIM42-00010",
+    "event_type": "earthquake",
+    "latitude": 37.3231,
+    "longitude": 149.2856,
+    "magnitude": 3.46,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-04-25T20:34:41.648861+00:00",
+    "region": "Banda Sea",
+    "reviewed": false,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "intermediate",
+    "depth_km": 191.1,
+    "event_id": "SIM42-00003",
+    "event_type": "earthquake",
+    "latitude": 33.7509,
+    "longitude": 141.9615,
+    "magnitude": 3.04,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-05-03T20:34:05.574672+00:00",
+    "region": "Hindu Kush",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 17.3,
+    "event_id": "SIM42-00022",
+    "event_type": "earthquake",
+    "latitude": 32.9808,
+    "longitude": 139.7761,
+    "magnitude": 3.39,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-05-04T09:37:46.287882+00:00",
+    "region": "Honshu",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "intermediate",
+    "depth_km": 132.0,
+    "event_id": "SIM42-00005",
+    "event_type": "earthquake",
+    "latitude": 33.4912,
+    "longitude": 145.4242,
+    "magnitude": 3.09,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-05-12T23:55:22.185202+00:00",
+    "region": "Hindu Kush",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 5.6,
+    "event_id": "SIM42-00030",
+    "event_type": "earthquake",
+    "latitude": 35.9145,
+    "longitude": 143.9453,
+    "magnitude": 4.83,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-05-19T07:48:16.280056+00:00",
+    "region": "Mindanao",
+    "reviewed": false,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 12.7,
+    "event_id": "SIM42-00008",
+    "event_type": "earthquake",
+    "latitude": 38.0739,
+    "longitude": 145.6874,
+    "magnitude": 4.98,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-05-19T12:01:46.811269+00:00",
+    "region": "Vanuatu",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 4.7,
+    "event_id": "SIM42-00004",
+    "event_type": "earthquake",
+    "latitude": 33.2546,
+    "longitude": 142.6048,
+    "magnitude": 3.06,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-06-17T16:33:43.005331+00:00",
+    "region": "Banda Sea",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 7.4,
+    "event_id": "SIM42-00019",
+    "event_type": "earthquake",
+    "latitude": 41.9829,
+    "longitude": 133.2763,
+    "magnitude": 3.03,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-06-27T09:16:35.251153+00:00",
+    "region": "Vanuatu",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 16.8,
+    "event_id": "SIM42-00001",
+    "event_type": "earthquake",
+    "latitude": 34.1322,
+    "longitude": 140.4635,
+    "magnitude": 3.01,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-07-04T10:54:44.365628+00:00",
+    "region": "Honshu",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "intermediate",
+    "depth_km": 117.0,
+    "event_id": "SIM42-00041",
+    "event_type": "earthquake",
+    "latitude": 31.6383,
+    "longitude": 145.0911,
+    "magnitude": 3.13,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-07-04T11:23:00.056178+00:00",
+    "region": "Aleutian Arc",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 54.6,
+    "event_id": "SIM42-00035",
+    "event_type": "earthquake",
+    "latitude": 31.9492,
+    "longitude": 137.1573,
+    "magnitude": 4.19,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-07-10T19:34:35.717016+00:00",
+    "region": "Honshu",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 14.8,
+    "event_id": "SIM42-00027",
+    "event_type": "earthquake",
+    "latitude": 35.6014,
+    "longitude": 138.1721,
+    "magnitude": 3.07,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-07-15T17:51:47.535317+00:00",
+    "region": "Central Chile",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 8.3,
+    "event_id": "SIM42-00037",
+    "event_type": "earthquake",
+    "latitude": 31.2739,
+    "longitude": 136.4495,
+    "magnitude": 3.31,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-07-16T05:40:38.567749+00:00",
+    "region": "Central Chile",
+    "reviewed": false,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 53.9,
+    "event_id": "SIM42-00032",
+    "event_type": "earthquake",
+    "latitude": 31.9541,
+    "longitude": 150.0789,
+    "magnitude": 3.6,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-07-17T21:37:47.870539+00:00",
+    "region": "Aleutian Arc",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 8.8,
+    "event_id": "SIM42-00040",
+    "event_type": "earthquake",
+    "latitude": 36.3167,
+    "longitude": 141.4802,
+    "magnitude": 3.14,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-07-21T22:14:20.738944+00:00",
+    "region": "Sumatra",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "intermediate",
+    "depth_km": 70.5,
+    "event_id": "SIM42-00013",
+    "event_type": "earthquake",
+    "latitude": 36.354,
+    "longitude": 141.9353,
+    "magnitude": 3.21,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-08-06T16:32:35.193164+00:00",
+    "region": "Sumatra",
+    "reviewed": false,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 8.8,
+    "event_id": "SIM42-00016",
+    "event_type": "earthquake",
+    "latitude": 35.3576,
+    "longitude": 135.2515,
+    "magnitude": 3.8,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-08-17T05:37:46.904311+00:00",
+    "region": "Vanuatu",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 10.4,
+    "event_id": "SIM42-00036",
+    "event_type": "earthquake",
+    "latitude": 33.7665,
+    "longitude": 142.891,
+    "magnitude": 3.27,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-08-24T14:35:12.876784+00:00",
+    "region": "Hindu Kush",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 17.1,
+    "event_id": "SIM42-00049",
+    "event_type": "earthquake",
+    "latitude": 38.4736,
+    "longitude": 132.6823,
+    "magnitude": 3.22,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-08-29T21:53:26.451161+00:00",
+    "region": "Mindanao",
+    "reviewed": false,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 28.3,
+    "event_id": "SIM42-00007",
+    "event_type": "earthquake",
+    "latitude": 36.2018,
+    "longitude": 137.9418,
+    "magnitude": 3.53,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-09-02T14:44:04.299175+00:00",
+    "region": "Hindu Kush",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "intermediate",
+    "depth_km": 72.2,
+    "event_id": "SIM42-00021",
+    "event_type": "earthquake",
+    "latitude": 41.053,
+    "longitude": 137.101,
+    "magnitude": 3.22,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-09-18T05:25:58.806824+00:00",
+    "region": "South Sandwich",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "intermediate",
+    "depth_km": 73.6,
+    "event_id": "SIM42-00031",
+    "event_type": "earthquake",
+    "latitude": 35.7177,
+    "longitude": 136.8014,
+    "magnitude": 3.66,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-09-24T15:13:35.690014+00:00",
+    "region": "Kuril Islands",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 11.0,
+    "event_id": "SIM42-00011",
+    "event_type": "earthquake",
+    "latitude": 33.6151,
+    "longitude": 138.2635,
+    "magnitude": 3.34,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-09-29T22:06:12.539241+00:00",
+    "region": "Sumatra",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 7.9,
+    "event_id": "SIM42-00029",
+    "event_type": "earthquake",
+    "latitude": 34.3325,
+    "longitude": 139.826,
+    "magnitude": 3.12,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-10-03T01:14:01.734764+00:00",
+    "region": "Banda Sea",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 2.2,
+    "event_id": "SIM42-00042",
+    "event_type": "earthquake",
+    "latitude": 32.1446,
+    "longitude": 141.4872,
+    "magnitude": 3.44,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-10-09T11:00:15.817147+00:00",
+    "region": "Mindanao",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 48.5,
+    "event_id": "SIM42-00017",
+    "event_type": "earthquake",
+    "latitude": 38.8882,
+    "longitude": 145.5575,
+    "magnitude": 3.33,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-10-12T04:46:04.630093+00:00",
+    "region": "Aleutian Arc",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 8.5,
+    "event_id": "SIM42-00045",
+    "event_type": "earthquake",
+    "latitude": 35.7523,
+    "longitude": 142.9359,
+    "magnitude": 3.94,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-10-12T17:49:05.803658+00:00",
+    "region": "Banda Sea",
+    "reviewed": false,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 2.5,
+    "event_id": "SIM42-00039",
+    "event_type": "earthquake",
+    "latitude": 40.8088,
+    "longitude": 139.533,
+    "magnitude": 3.15,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-10-26T05:49:56.005001+00:00",
+    "region": "Hindu Kush",
+    "reviewed": false,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 5.5,
+    "event_id": "SIM42-00009",
+    "event_type": "earthquake",
+    "latitude": 31.9219,
+    "longitude": 146.1091,
+    "magnitude": 3.71,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-10-27T22:59:26.604599+00:00",
+    "region": "Banda Sea",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "intermediate",
+    "depth_km": 125.4,
+    "event_id": "SIM42-00048",
+    "event_type": "earthquake",
+    "latitude": 35.4452,
+    "longitude": 138.1392,
+    "magnitude": 3.11,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-11-10T09:16:36.774188+00:00",
+    "region": "Kuril Islands",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 37.1,
+    "event_id": "SIM42-00028",
+    "event_type": "earthquake",
+    "latitude": 35.011,
+    "longitude": 149.064,
+    "magnitude": 3.35,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-11-11T09:25:05.367769+00:00",
+    "region": "Aleutian Arc",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 26.2,
+    "event_id": "SIM42-00047",
+    "event_type": "earthquake",
+    "latitude": 41.4544,
+    "longitude": 141.0134,
+    "magnitude": 3.7,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-12-06T17:56:49.782420+00:00",
+    "region": "Honshu",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 33.0,
+    "event_id": "SIM42-00034",
+    "event_type": "earthquake",
+    "latitude": 42.2437,
+    "longitude": 143.2959,
+    "magnitude": 3.37,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-12-10T16:22:55.468297+00:00",
+    "region": "Sumatra",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 69.1,
+    "event_id": "SIM42-00026",
+    "event_type": "earthquake",
+    "latitude": 28.6738,
+    "longitude": 141.3298,
+    "magnitude": 3.04,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-12-26T05:17:14.105637+00:00",
+    "region": "Banda Sea",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  },
+  {
+    "depth_class": "shallow",
+    "depth_km": 29.1,
+    "event_id": "SIM42-00018",
+    "event_type": "earthquake",
+    "latitude": 33.0566,
+    "longitude": 140.1394,
+    "magnitude": 3.71,
+    "magnitude_type": "Mw",
+    "origin_time": "2025-12-26T15:24:55.006372+00:00",
+    "region": "Honshu",
+    "reviewed": true,
+    "tags": [
+      "synthetic"
+    ],
+    "uncertainty_km": 5.0
+  }
+]

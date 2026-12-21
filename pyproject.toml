@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geology-seismic-analyzer"
+version = "1.0.0"
+description = "Standard-library-only geology and seismology toolkit: catalogs, waveforms, location, hazard, reporting"
+authors = [{ name = "Ammar (AI Engineer)" }]
+classifiers = ["License :: OSI Approved :: MIT License"]
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["geology", "seismology", "earthquake", "waveform", "hazard", "catalog"]
+dependencies = []
+
+[project.scripts]
+geology-seismic-analyzer = "geology_seismic_analyzer.cli:main"
+
+[tool.setuptools]
+packages = ["geology_seismic_analyzer"]

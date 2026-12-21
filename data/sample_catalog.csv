@@ -1,0 +1,51 @@
+event_id,origin_time,latitude,longitude,depth_km,magnitude,magnitude_type,region,event_type,uncertainty_km,reviewed,tags
+SIM42-00014,2025-01-05T04:34:25.507989+00:00,24.5296,138.063,120.3,3.55,Mw,Vanuatu,earthquake,5.0,True,synthetic
+SIM42-00033,2025-01-21T18:15:54.426324+00:00,26.1187,141.3045,47.4,3.31,Mw,Central Chile,earthquake,5.0,True,synthetic
+SIM42-00023,2025-01-25T14:25:36.747287+00:00,41.2685,140.2834,5.6,3.01,Mw,South Sandwich,earthquake,5.0,True,synthetic
+SIM42-00025,2025-02-04T10:17:38.318168+00:00,35.1991,144.5229,33.4,3.47,Mw,South Sandwich,earthquake,5.0,True,synthetic
+SIM42-00043,2025-02-10T20:00:54.698265+00:00,29.1572,142.2357,51.4,4.26,Mw,Central Chile,earthquake,5.0,True,synthetic
+SIM42-00044,2025-02-16T12:25:21.896082+00:00,37.6797,135.4425,11.6,3.16,Mw,Aleutian Arc,earthquake,5.0,False,synthetic
+SIM42-00024,2025-02-18T07:03:06.461392+00:00,35.4479,145.9311,16.5,4.19,Mw,Sumatra,earthquake,5.0,True,synthetic
+SIM42-00012,2025-02-20T11:47:09.906878+00:00,31.7182,138.0998,357.4,3.3,Mw,Aleutian Arc,earthquake,5.0,False,synthetic
+SIM42-00038,2025-02-27T13:51:44.105218+00:00,41.0264,134.4021,29.7,3.78,Mw,Mindanao,earthquake,5.0,True,synthetic
+SIM42-00015,2025-02-27T17:27:42.941014+00:00,35.4253,136.3773,22.8,3.0,Mw,Mindanao,earthquake,5.0,False,synthetic
+SIM42-00046,2025-03-01T07:30:55.727279+00:00,34.9701,130.8778,18.2,3.7,Mw,Central Chile,earthquake,5.0,False,synthetic
+SIM42-00000,2025-03-23T11:19:33.838261+00:00,34.4236,139.3084,21.3,3.58,Mw,Vanuatu,earthquake,5.0,True,synthetic
+SIM42-00006,2025-03-26T23:14:53.392281+00:00,35.4577,143.2745,7.0,3.05,Mw,Mindanao,earthquake,5.0,True,synthetic
+SIM42-00020,2025-04-07T17:53:45.850254+00:00,38.143,143.2799,49.9,3.89,Mw,Banda Sea,earthquake,5.0,False,synthetic
+SIM42-00002,2025-04-12T12:57:02.174762+00:00,33.7439,136.0217,37.8,3.88,Mw,Central Chile,earthquake,5.0,True,synthetic
+SIM42-00010,2025-04-25T20:34:41.648861+00:00,37.3231,149.2856,127.4,3.46,Mw,Banda Sea,earthquake,5.0,False,synthetic
+SIM42-00003,2025-05-03T20:34:05.574672+00:00,33.7509,141.9615,191.1,3.04,Mw,Hindu Kush,earthquake,5.0,True,synthetic
+SIM42-00022,2025-05-04T09:37:46.287882+00:00,32.9808,139.7761,17.3,3.39,Mw,Honshu,earthquake,5.0,True,synthetic
+SIM42-00005,2025-05-12T23:55:22.185202+00:00,33.4912,145.4242,132.0,3.09,Mw,Hindu Kush,earthquake,5.0,True,synthetic
+SIM42-00030,2025-05-19T07:48:16.280056+00:00,35.9145,143.9453,5.6,4.83,Mw,Mindanao,earthquake,5.0,False,synthetic
+SIM42-00008,2025-05-19T12:01:46.811269+00:00,38.0739,145.6874,12.7,4.98,Mw,Vanuatu,earthquake,5.0,True,synthetic
+SIM42-00004,2025-06-17T16:33:43.005331+00:00,33.2546,142.6048,4.7,3.06,Mw,Banda Sea,earthquake,5.0,True,synthetic
+SIM42-00019,2025-06-27T09:16:35.251153+00:00,41.9829,133.2763,7.4,3.03,Mw,Vanuatu,earthquake,5.0,True,synthetic
+SIM42-00001,2025-07-04T10:54:44.365628+00:00,34.1322,140.4635,16.8,3.01,Mw,Honshu,earthquake,5.0,True,synthetic
+SIM42-00041,2025-07-04T11:23:00.056178+00:00,31.6383,145.0911,117.0,3.13,Mw,Aleutian Arc,earthquake,5.0,True,synthetic
+SIM42-00035,2025-07-10T19:34:35.717016+00:00,31.9492,137.1573,54.6,4.19,Mw,Honshu,earthquake,5.0,True,synthetic
+SIM42-00027,2025-07-15T17:51:47.535317+00:00,35.6014,138.1721,14.8,3.07,Mw,Central Chile,earthquake,5.0,True,synthetic
+SIM42-00037,2025-07-16T05:40:38.567749+00:00,31.2739,136.4495,8.3,3.31,Mw,Central Chile,earthquake,5.0,False,synthetic
+SIM42-00032,2025-07-17T21:37:47.870539+00:00,31.9541,150.0789,53.9,3.6,Mw,Aleutian Arc,earthquake,5.0,True,synthetic
+SIM42-00040,2025-07-21T22:14:20.738944+00:00,36.3167,141.4802,8.8,3.14,Mw,Sumatra,earthquake,5.0,True,synthetic
+SIM42-00013,2025-08-06T16:32:35.193164+00:00,36.354,141.9353,70.5,3.21,Mw,Sumatra,earthquake,5.0,False,synthetic
+SIM42-00016,2025-08-17T05:37:46.904311+00:00,35.3576,135.2515,8.8,3.8,Mw,Vanuatu,earthquake,5.0,True,synthetic
+SIM42-00036,2025-08-24T14:35:12.876784+00:00,33.7665,142.891,10.4,3.27,Mw,Hindu Kush,earthquake,5.0,True,synthetic
+SIM42-00049,2025-08-29T21:53:26.451161+00:00,38.4736,132.6823,17.1,3.22,Mw,Mindanao,earthquake,5.0,False,synthetic
+SIM42-00007,2025-09-02T14:44:04.299175+00:00,36.2018,137.9418,28.3,3.53,Mw,Hindu Kush,earthquake,5.0,True,synthetic
+SIM42-00021,2025-09-18T05:25:58.806824+00:00,41.053,137.101,72.2,3.22,Mw,South Sandwich,earthquake,5.0,True,synthetic
+SIM42-00031,2025-09-24T15:13:35.690014+00:00,35.7177,136.8014,73.6,3.66,Mw,Kuril Islands,earthquake,5.0,True,synthetic
+SIM42-00011,2025-09-29T22:06:12.539241+00:00,33.6151,138.2635,11.0,3.34,Mw,Sumatra,earthquake,5.0,True,synthetic
+SIM42-00029,2025-10-03T01:14:01.734764+00:00,34.3325,139.826,7.9,3.12,Mw,Banda Sea,earthquake,5.0,True,synthetic
+SIM42-00042,2025-10-09T11:00:15.817147+00:00,32.1446,141.4872,2.2,3.44,Mw,Mindanao,earthquake,5.0,True,synthetic
+SIM42-00017,2025-10-12T04:46:04.630093+00:00,38.8882,145.5575,48.5,3.33,Mw,Aleutian Arc,earthquake,5.0,True,synthetic
+SIM42-00045,2025-10-12T17:49:05.803658+00:00,35.7523,142.9359,8.5,3.94,Mw,Banda Sea,earthquake,5.0,False,synthetic
+SIM42-00039,2025-10-26T05:49:56.005001+00:00,40.8088,139.533,2.5,3.15,Mw,Hindu Kush,earthquake,5.0,False,synthetic
+SIM42-00009,2025-10-27T22:59:26.604599+00:00,31.9219,146.1091,5.5,3.71,Mw,Banda Sea,earthquake,5.0,True,synthetic
+SIM42-00048,2025-11-10T09:16:36.774188+00:00,35.4452,138.1392,125.4,3.11,Mw,Kuril Islands,earthquake,5.0,True,synthetic
+SIM42-00028,2025-11-11T09:25:05.367769+00:00,35.011,149.064,37.1,3.35,Mw,Aleutian Arc,earthquake,5.0,True,synthetic
+SIM42-00047,2025-12-06T17:56:49.782420+00:00,41.4544,141.0134,26.2,3.7,Mw,Honshu,earthquake,5.0,True,synthetic
+SIM42-00034,2025-12-10T16:22:55.468297+00:00,42.2437,143.2959,33.0,3.37,Mw,Sumatra,earthquake,5.0,True,synthetic
+SIM42-00026,2025-12-26T05:17:14.105637+00:00,28.6738,141.3298,69.1,3.04,Mw,Banda Sea,earthquake,5.0,True,synthetic
+SIM42-00018,2025-12-26T15:24:55.006372+00:00,33.0566,140.1394,29.1,3.71,Mw,Honshu,earthquake,5.0,True,synthetic

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Test / coverage output
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Local data products
+*.db
+*.sqlite
+*.sqlite3
+report.md
+map.svg
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
