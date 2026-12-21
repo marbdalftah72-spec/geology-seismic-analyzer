@@ -200,3 +200,14 @@ the API facade and the CLI.
 ## License
 
 MIT License.
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Geology Seismic Analyzer cover](https://capsule-render.vercel.app/api?type=waving&color=0:355c7d,50:6c5b7b,100:c06c84&height=160&section=header&text=Geology%20Seismic%20Analyzer&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Geology Seismic Analyzer repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=geology-seismic-analyzer&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
