@@ -96,7 +96,7 @@ a field laptop, a CI job, or a teaching environment — with zero installs.
 ## Quick start
 
 ```bash
-cd project56-geology-seismic-analyzer
+cd geology-seismic-analyzer
 
 # End-to-end synthetic demo (catalog + report + alert)
 python3 -m geology_seismic_analyzer demo --events 120 --seed 42
